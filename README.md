@@ -169,14 +169,6 @@ Let's build something extraordinary together.
 
 <br/><br/>
 
-**Official Website**
-
-[https://fabletech.co](https://fabletech.co)
-
-**Business Enquiries**
-
-[+91 82090 04143](https://wa.me/918209004143)
-
 </div>
 
 ---
