@@ -1,74 +1,81 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563eb,100:9333ea&height=230&section=header&text=FABLE%20TECH&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Innovate.%20Engineer.%20Transform.&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:161B22,100:30363D&height=250&section=header&text=FABLE%20TECH&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INNOVATE%20.%20ENGINEER%20.%20TRANSFORM&descAlignY=60&descSize=16"/>
 
-<a href="https://fabletech.co">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Welcome+to+Fable+Technologies;Engineering+the+Digital+Future;Building+Beyond+Expectations;Technology+Without+Limits" alt="Fable Technologies"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Engineering+the+Digital+Future;Technology+Beyond+Boundaries;Built+for+Performance.+Designed+to+Scale.;Transforming+Ideas+into+Reality" alt="Fable Technologies"/>
 
 <br/>
 
-![Established](https://img.shields.io/badge/ESTABLISHED-2026-6366F1?style=for-the-badge)
-![Industry](https://img.shields.io/badge/INDUSTRY-TECHNOLOGY-0EA5E9?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=for-the-badge)
+<a href="https://fabletech.co">
+  <img src="https://img.shields.io/badge/FABLE-TECHNOLOGIES-161B22?style=for-the-badge&logoColor=white&labelColor=0D1117"/>
+</a>
+
+<img src="https://img.shields.io/badge/ESTABLISHED-2026-161B22?style=for-the-badge&labelColor=0D1117"/>
+
+<img src="https://img.shields.io/badge/ENGINEERING-THE_FUTURE-0969DA?style=for-the-badge&labelColor=0D1117"/>
 
 </div>
 
 ---
 
-## ✦ About Fable Technologies
+## 01 / About Us
 
-**Fable Technologies**, also known as **Fable Tech**, is a technology company established in **2026**, dedicated to engineering innovative, scalable, and future-ready digital solutions.
+<img align="right" width="85" src="https://cdn.simpleicons.org/github/58A6FF"/>
 
-We transform ambitious ideas into powerful digital products by combining modern technology, intelligent engineering, and exceptional design.
+**Fable Technologies** — also known as **Fable Tech** — is a technology company established in **2026**, focused on building powerful, scalable, and future-ready digital solutions.
 
-Our mission is to empower businesses with technology that simplifies complexity, accelerates growth, and creates meaningful digital experiences.
+We combine modern engineering, intelligent architecture, and exceptional design to transform complex business requirements into seamless digital experiences.
 
-> **We don't just build software. We engineer possibilities.**
+Our vision is to empower businesses through technology that drives innovation, efficiency, and sustainable growth.
+
+> We don't just develop software. We engineer the future.
+
+<br/>
 
 ---
 
-## 🚀 What We Build
+## 02 / Our Expertise
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Web Development
+<img src="https://img.shields.io/badge/01-WEB_DEVELOPMENT-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161B22"/>
 
-Modern, responsive, high-performance websites and scalable web applications designed for the digital-first world.
+### Web Development
 
-![Web](https://img.shields.io/badge/WEB-DEVELOPMENT-2563EB?style=flat-square)
+High-performance websites, modern web applications, and scalable digital platforms engineered for exceptional experiences.
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 Application Development
+<img src="https://img.shields.io/badge/02-APP_DEVELOPMENT-0969DA?style=for-the-badge&logo=android&logoColor=white&labelColor=161B22"/>
 
-Intuitive, reliable, and feature-rich mobile applications built around exceptional user experiences.
+### Application Development
 
-![Apps](https://img.shields.io/badge/APP-DEVELOPMENT-9333EA?style=flat-square)
+Powerful, intuitive, and reliable mobile applications designed for modern users and evolving business requirements.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ Enterprise Software
+<img src="https://img.shields.io/badge/03-ENTERPRISE_SOFTWARE-0969DA?style=for-the-badge&logo=databricks&logoColor=white&labelColor=161B22"/>
 
-Custom enterprise-grade software solutions designed to streamline operations, automate workflows, and support business growth.
+### Enterprise Software
 
-![Software](https://img.shields.io/badge/ENTERPRISE-SOFTWARE-F97316?style=flat-square)
+Enterprise-grade software, business automation, custom management systems, and intelligent digital infrastructure.
 
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Cloud Solutions
+<img src="https://img.shields.io/badge/04-CLOUD_SOLUTIONS-0969DA?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=161B22"/>
 
-Scalable cloud infrastructure, intelligent deployments, and modern cloud-based solutions for evolving business needs.
+### Cloud Solutions
 
-![Cloud](https://img.shields.io/badge/CLOUD-SOLUTIONS-06B6D4?style=flat-square)
+Scalable cloud architecture, infrastructure management, modern deployments, and reliable cloud-based solutions.
 
 </td>
 </tr>
@@ -76,74 +83,99 @@ Scalable cloud infrastructure, intelligent deployments, and modern cloud-based s
 
 ---
 
-## 💎 Our Engineering Philosophy
+## 03 / Engineering Principles
 
 <div align="center">
 
-![Innovation](https://img.shields.io/badge/Innovation-7C3AED?style=for-the-badge&logo=lightning&logoColor=white)
-![Performance](https://img.shields.io/badge/Performance-EF4444?style=for-the-badge&logo=speedtest&logoColor=white)
-![Security](https://img.shields.io/badge/Security-2563EB?style=for-the-badge&logo=letsencrypt&logoColor=white)
-![Scalability](https://img.shields.io/badge/Scalability-0891B2?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Reliability](https://img.shields.io/badge/Reliability-16A34A?style=for-the-badge)
-![Quality](https://img.shields.io/badge/Quality-F59E0B?style=for-the-badge)
+<img src="https://img.shields.io/badge/PERFORMANCE-161B22?style=for-the-badge&logo=speedtest&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/SECURITY-161B22?style=for-the-badge&logo=letsencrypt&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/SCALABILITY-161B22?style=for-the-badge&logo=kubernetes&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/RELIABILITY-161B22?style=for-the-badge&logo=checkmarx&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/INNOVATION-161B22?style=for-the-badge&logo=rocket&logoColor=58A6FF"/>
 
 </div>
 
-- **Innovation First** — Turning ideas into meaningful technological advancements.
-- **Performance Driven** — Engineering fast and efficient digital products.
-- **Security Focused** — Building with privacy and security in mind.
-- **Built to Scale** — Creating solutions that evolve with your business.
-- **Quality Obsessed** — Prioritizing excellence in every line of code.
+<br/>
+
+| Principle | Our Approach |
+| :--- | :--- |
+| **Performance** | Optimized engineering for speed and efficiency. |
+| **Security** | Security-conscious architecture from the ground up. |
+| **Scalability** | Infrastructure designed to evolve with businesses. |
+| **Reliability** | Consistent, dependable, and maintainable solutions. |
+| **Innovation** | Solving real-world challenges through modern technology. |
+| **Quality** | Excellence throughout the development lifecycle. |
 
 ---
 
-## 📊 Our GitHub Presence
+## 04 / Our Development Approach
+
+```text
+  DISCOVER        DESIGN         DEVELOP        DEPLOY
+     |               |              |              |
+     +-------------->+------------->+------------->+
+     |               |              |              |
+  Research      Architecture    Engineering     Delivery
+  Strategy      Experience      Optimization    Support
+```
+
+From initial strategy to final deployment, we focus on delivering digital products that are functional, efficient, and built for long-term success.
+
+---
+
+## 05 / GitHub Presence
 
 <div align="center">
 
 <a href="https://github.com/FableTechno">
-  <img src="https://img.shields.io/github/followers/FableTechno?style=for-the-badge&logo=github&label=FOLLOWERS&color=6366F1"/>
+  <img src="https://img.shields.io/github/followers/FableTechno?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=0969DA&labelColor=161B22"/>
 </a>
 
 <a href="https://github.com/FableTechno?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0969DA?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=FableTechno&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=FableTechno&label=PROFILE+VIEWS&color=161B22&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🌍 Connect With Us
+## 06 / Connect With Us
 
 <div align="center">
 
-**Have an idea? Let's turn it into reality.**
+### Great ideas deserve exceptional engineering.
+
+Let's build something extraordinary together.
 
 <br/>
 
 <a href="https://fabletech.co">
-  <img src="https://img.shields.io/badge/Official_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WEBSITE-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF"/>
 </a>
 <a href="https://instagram.com/FableTech.co">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
 </a>
 <a href="https://www.facebook.com/profile.php?id=61595370962790">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FACEBOOK-161B22?style=for-the-badge&logo=facebook&logoColor=1877F2"/>
 </a>
 <a href="https://wa.me/918209004143">
-  <img src="https://img.shields.io/badge/WhatsApp_Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WHATSAPP-161B22?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
 </a>
 <a href="https://github.com/FableTechno">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 <br/><br/>
 
-**Official Website:** [www.fabletech.co](https://fabletech.co)
+**Official Website**
 
-**Business Enquiries:** [+91 82090 04143](https://wa.me/918209004143)
+[https://fabletech.co](https://fabletech.co)
+
+**Business Enquiries**
+
+[+91 82090 04143](https://wa.me/918209004143)
 
 </div>
 
@@ -151,16 +183,18 @@ Scalable cloud infrastructure, intelligent deployments, and modern cloud-based s
 
 <div align="center">
 
-### BUILDING TODAY. ENGINEERING TOMORROW.
-
-**FABLE TECHNOLOGIES**
-
-*Innovation is not an option. It's our foundation.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B22,100:0D1117&height=3"/>
 
 <br/>
 
-© 2026 Fable Technologies. All Rights Reserved.
+### F A B L E &nbsp; T E C H N O L O G I E S
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563eb,100:9333ea&height=120&section=footer"/>
+**BUILDING TODAY. ENGINEERING TOMORROW.**
+
+Established in 2026
+
+<sub>Copyright © 2026 Fable Technologies. All Rights Reserved.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:161B22,100:30363D&height=130&section=footer"/>
 
 </div>
